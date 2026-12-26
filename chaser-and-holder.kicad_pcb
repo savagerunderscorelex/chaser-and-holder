@@ -6644,16 +6644,93 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "I Heart U \nthis Christmas! "
-		(at 130.75 75.5 0)
+	(gr_text "I Definitely Heart U \nthis Christmas! "
+		(at 127.25 77.75 0)
 		(layer "F.SilkS")
 		(uuid "b3e51877-8eaa-4b67-a909-bb7519b0f2b3")
 		(effects
 			(font
-				(size 3 3)
-				(thickness 0.1)
+				(size 3 2.3)
+				(thickness 0.46)
+				(bold yes)
 			)
 			(justify left bottom)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "17524dc4-81c5-4bbb-ab6b-e97025d379df")
+		(pts
+			(xy 74 60.25) (xy 167.75 60.25)
+		)
+		(height -13.5)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "93.75"
+			(at 120.875 45.65 0)
+			(layer "F.SilkS")
+			(uuid "17524dc4-81c5-4bbb-ab6b-e97025d379df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "1ba4df34-2c5d-414f-9977-7e5ddb83f28f")
+		(pts
+			(xy 167.75 60.25) (xy 167.75 126.5)
+		)
+		(height 25.5)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "66.25"
+			(at 192.15 93.375 90)
+			(layer "F.SilkS")
+			(uuid "1ba4df34-2c5d-414f-9977-7e5ddb83f28f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
 		)
 	)
 	(segment
